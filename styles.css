@@ -1,2 +1,8 @@
 
 /* Your CSS Code here. */
+.holder {
+    display: flex;
+    flex-wrap: wrap; /* allows items to move to the next row if needed */
+    justify-content: space-around; /* evenly places items in the row */
+    gap: 10px; /* optional, adds spacing between items */
+}
